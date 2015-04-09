@@ -7,6 +7,7 @@ Welcome to the automated-openstack-deployment wiki!
      rpm -ivh http://yum.puppetlabs.com/puppetlabs-release-el-6.noarch.rpm
 
    - Install the Puppet Master server
+
      _yum install puppet-server_
 
 2. 
