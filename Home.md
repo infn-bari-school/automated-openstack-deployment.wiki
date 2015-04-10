@@ -1,16 +1,17 @@
 Welcome to the automated-openstack-deployment wiki!
 ---
 
-1. Install a puppet master
+1. Install a Puppet Master
 
-   - Install the repo for puppet software
-
-     _rpm -ivh http://yum.puppetlabs.com/puppetlabs-release-el-6.noarch.rpm_
+   - Install the repo for puppet software for Ubuntu 14.04
+      * `wget https://apt.puppetlabs.com/puppetlabs-release-trusty.deb`
+      * `sudo dpkg -i puppetlabs-release-trusty.deb`
+      * `sudo apt-get update`
 
    - Install the Puppet Master server
+      * `sudo apt-get install puppet master`
+      * `sudo service puppetmaster status`
 
-     _yum install puppet-server_
-   
    - Hiera will be automatically installed as puppet dependence
 
 2. Configure the Puppet Master
