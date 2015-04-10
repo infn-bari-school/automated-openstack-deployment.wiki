@@ -25,5 +25,6 @@ Welcome to the automated-openstack-deployment wiki!
      
       * `wget -O /etc/puppet/puppet.conf https://raw.githubusercontent.com/pon-prisma/OpenStack-Installation-Guide/master/puppet/config/puppet.conf` 
 
-    Create the hieradata directory
-      *  `sudo mkdir /etc/puppet/hieradata`
+    Create some directories for future use
+      *  `sudo mkdir -p /etc/puppet/hieradata/nodes`
+      *  `sudo mkdir /etc/puppet/manifests/nodes`
