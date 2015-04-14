@@ -45,3 +45,10 @@ Welcome to the automated-openstack-deployment wiki!
 
    - Install the Puppet Agent
       * `sudo apt-get install puppet `
+
+4. Test Puppet Master and Agent communication
+
+   - Install the ntp module
+      * `sudo puppet module install puppetlabs-ntp`
+
+   - deploy a default ntp configuration
