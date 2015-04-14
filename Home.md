@@ -26,8 +26,8 @@ Welcome to the automated-openstack-deployment wiki!
       * `sudo wget -O /etc/puppet/puppet.conf http://goo.gl/c8WUiH` 
 
     Create some directories for future use
-      *  `sudo mkdir -p /etc/puppet/hieradata/nodes`
-      *  `sudo mkdir /etc/puppet/manifests/nodes`
+      *  `sudo mkdir -p /etc/puppet/environments/production/hieradata/nodes`
+      *  `sudo mkdir /etc/puppet/environments/production/manifests/nodes`
 
    Start the Puppet Master
       *  `sudo service puppet master start`
@@ -52,3 +52,4 @@ Welcome to the automated-openstack-deployment wiki!
       * `sudo puppet module install puppetlabs-ntp`
 
    - deploy a default ntp configuration
+      * `wget -o /etc/puppet/environments/production/hieradata/common.yaml http://goo.gl/MBVxRw`
