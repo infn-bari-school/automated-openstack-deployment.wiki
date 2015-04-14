@@ -50,6 +50,7 @@ Welcome to the automated-openstack-deployment wiki!
 
    - PM: Install the ntp module
       * `sudo puppet module install puppetlabs-ntp`
+      * `sudo puppet module install saz-timezone`
 
    - PM: deploy a default ntp configuration
       * `sudo cd /etc/puppet/environments/production`
