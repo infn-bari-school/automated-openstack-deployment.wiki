@@ -28,3 +28,10 @@ Welcome to the automated-openstack-deployment wiki!
     Create some directories for future use
       *  `sudo mkdir -p /etc/puppet/hieradata/nodes`
       *  `sudo mkdir /etc/puppet/manifests/nodes`
+
+   Start the Puppet Master
+      *  `sudo service puppet master start`
+
+   Test the Puppet Master
+      *  `sudo service puppet master status`
+      *  `sudo telnet localhost 8140`
