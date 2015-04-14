@@ -53,8 +53,8 @@ Welcome to the automated-openstack-deployment wiki!
 
    - PM: deploy a default ntp configuration
       * `sudo cd /etc/puppet/environments/production`
-      * `sudo wget -o hieradata/common.yaml http://goo.gl/MBVxRw`
-      * `sudo wget -o manifests/site.pp http://goo.gl/IAi1QD` 
+      * `sudo wget -O hieradata/common.yaml http://goo.gl/MBVxRw`
+      * `sudo wget -) manifests/site.pp http://goo.gl/IAi1QD` 
 
    - PA: execute the puppet agent
       * `sudo puppet agent --server puppetmaster.openstacklocal --onetime --no-daemonize --verbose --environment production`
