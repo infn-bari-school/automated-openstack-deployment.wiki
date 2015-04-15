@@ -1,1 +1,0 @@
-Ceph deployment using puppet
