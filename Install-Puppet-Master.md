@@ -1,1 +1,34 @@
-Install Puppet Master
+Install a Puppet Master
+
+Install the repo for puppet software for Ubuntu 14.04
+
+wget https://apt.puppetlabs.com/puppetlabs-release-trusty.deb
+sudo dpkg -i puppetlabs-release-trusty.deb
+sudo apt-get update
+Install the Puppet Master server
+
+sudo apt-get install puppetmaster
+sudo service puppetmaster status
+Hiera will be automatically installed as puppet dependence
+
+Configure the Puppet Master
+
+Download all the configuration files in the config dir on this repo into /etc/puppet dir on your puppet master host. You don't need to modify them.
+
+sudo wget -O /etc/puppet/autosign.conf http://goo.gl/IyLnsw
+
+sudo wget -O /etc/puppet/hiera.yaml http://goo.gl/mQtMzx
+
+sudo wget -O /etc/puppet/puppet.conf http://goo.gl/c8WUiH
+
+Create some directories for future use
+
+sudo mkdir -p /etc/puppet/environments/production/hieradata/nodes
+sudo mkdir -p /etc/puppet/environments/production/manifests/nodes
+Start the Puppet Master
+
+sudo service puppetmaster restart
+Test the Puppet Master
+
+sudo service puppetmaster status
+sudo telnet localhost 8140
