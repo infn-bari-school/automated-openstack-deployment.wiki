@@ -38,6 +38,8 @@
    - PM: Install the ntp module
       * `sudo puppet module install puppetlabs-ntp`
       * `sudo puppet module install saz-timezone`
+      * `sudo puppet module install stephenrjohnson-puppet`
+
 
    - PM: deploy a default ntp configuration
       * `cd /etc/puppet/environments/production`
