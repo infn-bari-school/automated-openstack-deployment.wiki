@@ -33,7 +33,7 @@ Welcome to the automated-openstack-deployment wiki!
       *  `sudo service puppetmaster restart`
 
    Test the Puppet Master
-      *  `sudo service puppet master status`
+      *  `sudo service puppetmaster status`
       *  `sudo telnet localhost 8140`
 
 3. Install the Puppet Agent
