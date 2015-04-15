@@ -32,3 +32,17 @@
    Test the Puppet Master
       *  `sudo service puppetmaster status`
       *  `sudo telnet localhost 8140`
+
+3. Test Puppet Master[PM] and Agent[PA] communication
+
+   - PM: Install the ntp module
+      * `sudo puppet module install puppetlabs-ntp`
+      * `sudo puppet module install saz-timezone`
+
+   - PM: deploy a default ntp configuration
+      * `sudo cd /etc/puppet/environments/production`
+      * `sudo wget -O hieradata/common.yaml http://goo.gl/MBVxRw`
+      * `sudo wget -O manifests/site.pp http://goo.gl/IAi1QD` 
+
+   - PA: execute the puppet agent
+      * `sudo puppet agent --server puppetmaster --onetime --no-daemonize --verbose --environment production`
