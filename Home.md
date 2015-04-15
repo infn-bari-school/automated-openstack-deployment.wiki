@@ -27,10 +27,10 @@ Welcome to the automated-openstack-deployment wiki!
 
     Create some directories for future use
       *  `sudo mkdir -p /etc/puppet/environments/production/hieradata/nodes`
-      *  `sudo mkdir /etc/puppet/environments/production/manifests/nodes`
+      *  `sudo mkdir -p /etc/puppet/environments/production/manifests/nodes`
 
    Start the Puppet Master
-      *  `sudo service puppet master start`
+      *  `sudo service puppet master restart`
 
    Test the Puppet Master
       *  `sudo service puppet master status`
