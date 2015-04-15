@@ -30,7 +30,7 @@ Welcome to the automated-openstack-deployment wiki!
       *  `sudo mkdir -p /etc/puppet/environments/production/manifests/nodes`
 
    Start the Puppet Master
-      *  `sudo service puppet master restart`
+      *  `sudo service puppetmaster restart`
 
    Test the Puppet Master
       *  `sudo service puppet master status`
