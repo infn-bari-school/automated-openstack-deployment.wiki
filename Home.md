@@ -9,7 +9,7 @@ Welcome to the automated-openstack-deployment wiki!
       * `sudo apt-get update`
 
    - Install the Puppet Master server
-      * `sudo apt-get install puppetmaster`
+      * `sudo apt-get -y install puppetmaster`
       * `sudo service puppetmaster status`
 
    - Hiera will be automatically installed as puppet dependence
