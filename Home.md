@@ -12,7 +12,7 @@ b. Upload your ssh public key
 
 c. Customise the security group in order to feet your requirements
 
-d. Instantiate a vm using the flavour _m1.medium_ and the _image ubuntu_
+d. Instantiate one VM using the flavour _m1.medium_ and the _image ubuntu_
 
 ----
 1. Install a Puppet Master
