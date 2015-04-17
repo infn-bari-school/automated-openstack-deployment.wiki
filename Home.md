@@ -14,6 +14,10 @@ c. Customise the security group in order to feet your requirements
 
 ----
 1. Install a Puppet Master
+  
+   - define the puppet master in /etc/hosts
+      * `echo "< your puppetmaster vm ip address> puppetmaster.school.cloud.ba.infn.it puppetmaster"`
+      * `Eg: 172.20.0.46 puppetmaster.school.cloud.ba.infn.it puppetmaster`     
 
    - Install the repo for puppet software for Ubuntu 14.04
       * `wget https://apt.puppetlabs.com/puppetlabs-release-trusty.deb`
@@ -64,3 +68,7 @@ c. Customise the security group in order to feet your requirements
 
    - PA: execute the puppet agent
       * `sudo puppet agent --server puppetmaster.school.cloud.ba.infn.it --onetime --no-daemonize --verbose --environment production`
+
+   - issue the date command again, does it work ?
+      * `date`
+
