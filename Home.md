@@ -58,7 +58,7 @@ c. Customise the security group in order to feet your requirements
       * `sudo puppet module install saz-timezone`
 
    - PM: deploy a default ntp configuration
-      * `sudo cd /etc/puppet/environments/production`
+      * `sudo /etc/puppet/environments/production`
       * `sudo wget -O hieradata/common.yaml http://goo.gl/MBVxRw`
       * `sudo wget -O manifests/site.pp http://goo.gl/IAi1QD` 
 
