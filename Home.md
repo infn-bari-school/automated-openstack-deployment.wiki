@@ -60,7 +60,7 @@ c. Customise the security group in order to feet your requirements
    - PM: deploy a default ntp configuration
       * `sudo cd /etc/puppet/environments/production`
       * `sudo wget -O hieradata/common.yaml http://goo.gl/MBVxRw`
-      * `sudo wget -) manifests/site.pp http://goo.gl/IAi1QD` 
+      * `sudo wget -O manifests/site.pp http://goo.gl/IAi1QD` 
 
    - PA: execute the puppet agent
-      * `sudo puppet agent --server puppetmaster.openstacklocal --onetime --no-daemonize --verbose --environment production`
+      * `sudo puppet agent --server puppetmaster.school.cloud.ba.infn.it --onetime --no-daemonize --verbose --environment production`
