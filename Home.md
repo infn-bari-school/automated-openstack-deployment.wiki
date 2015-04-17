@@ -1,6 +1,17 @@
 Welcome to the automated-openstack-deployment wiki!
 ---
+Exploit cloud computing features in order to auto-provisioning the resources for a puppet server
 
+a. Login to the OpenStack Horizon dashboard
+      * `http://212.189.205.200/horizon/`
+      * `admin_group_< your group >`
+      * `< password >`
+
+b. Upload your ssh public key
+
+c. Customise the security group in order to feet your requirements
+
+----
 1. Install a Puppet Master
 
    - Install the repo for puppet software for Ubuntu 14.04
@@ -36,6 +47,8 @@ Welcome to the automated-openstack-deployment wiki!
       *  `sudo service puppetmaster status`
       *  `sudo telnet localhost 8140`
 
+4. Issue the following command, is it correct ?
+      * `date`
 
 3. Test Puppet Master[PM] and Agent[PA] communication
 
