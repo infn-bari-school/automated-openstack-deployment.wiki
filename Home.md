@@ -36,17 +36,8 @@ Welcome to the automated-openstack-deployment wiki!
       *  `sudo service puppetmaster status`
       *  `sudo telnet localhost 8140`
 
-3. Install the Puppet Agent
 
-   - Install the repo for puppet software for Ubuntu 14.04
-      * `wget https://apt.puppetlabs.com/puppetlabs-release-trusty.deb`
-      * `sudo dpkg -i puppetlabs-release-trusty.deb`
-      * `sudo apt-get update`
-
-   - Install the Puppet Agent
-      * `sudo apt-get install puppet `
-
-4. Test Puppet Master[PM] and Agent[PA] communication
+3. Test Puppet Master[PM] and Agent[PA] communication
 
    - PM: Install the ntp module
       * `sudo puppet module install puppetlabs-ntp`
