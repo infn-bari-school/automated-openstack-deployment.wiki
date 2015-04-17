@@ -3,9 +3,10 @@ Welcome to the automated-openstack-deployment wiki!
 Exploit cloud computing features in order to auto-provisioning the resources for a puppet server
 
 a. Login to the OpenStack Horizon dashboard
-      * `http://212.189.205.200/horizon/`
-      * `admin_group_< your group >`
-      * `< password >`
+
+* `http://212.189.205.200/horizon/`
+* `username: admin_group_< your group >`
+* `password: < your password >`
 
 b. Upload your ssh public key
 
