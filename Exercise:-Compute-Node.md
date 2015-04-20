@@ -1,0 +1,1 @@
+The student should try to instantiate a new Compute Node
