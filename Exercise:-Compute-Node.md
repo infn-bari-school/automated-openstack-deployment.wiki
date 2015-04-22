@@ -1,1 +1,1 @@
-The student should try to instantiate a new Compute Node
+The student should try to instantiate a new Compute Node named cn01
