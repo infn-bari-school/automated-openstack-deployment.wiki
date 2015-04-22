@@ -1,0 +1,1 @@
+Exercise: Deploy VM migration config on ComputeNode cn01
