@@ -7,4 +7,4 @@ list of some useful information about this class
  * `sudo su -`
 * We will have to private subnets for the class activity
  * 172.20.0.0/16 - 172.20.0.1
- * 172.30.0.0/16 - 172.30.0.1
+ * 90.147.169.0/24 - 90.147.169.1
