@@ -1,5 +1,7 @@
 Welcome to the automated-openstack-deployment wiki!
 
+THIS INSTRUCTION WILL FEET THE CLOUD SCHOOL ENVIRONMENT WHERE COMPUTING RESOURCES WILL BE INSTANTIATED ON AN ALREADY RUNNING OPENSTACK INSTANCE 
+
 list of some useful information about this class
 
 * We will work with server running Ubuntu 14.04
